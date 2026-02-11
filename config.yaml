@@ -1,0 +1,13 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@hivemind.com
+      name: Administrator
+      password: $2b$12$KjGM7I2YE6t/wNPKobJvjeUjGc.5LR/G5/k/bjHGbkQR0UGEUJX36 # hashed 'admin'
+cookie:
+  expiry_days: 30
+  key: random_signature_key
+  name: hivemind_auth_cookie
+preauthorized:
+  emails:
+  - admin@hivemind.com

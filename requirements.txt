@@ -1,0 +1,11 @@
+streamlit
+pandas
+pymongo
+motor
+python-dotenv
+openai
+google-generativeai
+plotly
+streamlit-authenticator
+requests
+prophet

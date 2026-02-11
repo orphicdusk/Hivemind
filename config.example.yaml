@@ -1,0 +1,13 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@example.com
+      name: Administrator
+      password: "YOUR_HASHED_PASSWORD_HERE" # Use stauth.Hasher to generate
+cookie:
+  expiry_days: 30
+  key: "YOUR_RANDOM_SIGNATURE_KEY"
+  name: hivemind_auth_cookie
+preauthorized:
+  emails:
+  - admin@example.com
