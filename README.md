@@ -14,7 +14,7 @@ HiveMind is a next-generation Retail Operating System powered by Multi-Agent AI.
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/your-username/HiveMind.git
+    git clone https://github.com/orphicdusk/HiveMind.git
     cd HiveMind
     ```
 
@@ -70,3 +70,4 @@ Contributions are welcome! Please open an issue or submit a pull request.
 ## 📄 License
 
 [MIT License](LICENSE)
+
