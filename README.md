@@ -45,10 +45,13 @@ HiveMind is a next-generation Retail Operating System powered by Multi-Agent AI.
 
 ## 🏃 Usage
 
-1.  **Seed Data (Optional)**
+1.  **Run Backend**
     To load real-world retail data for demonstration:
     ```bash
     python load_real_data.py
+    ```
+    ```bash
+    python simulation.py
     ```
 
 2.  **Run the Dashboard**
@@ -70,4 +73,5 @@ Contributions are welcome! Please open an issue or submit a pull request.
 ## 📄 License
 
 [MIT License](LICENSE)
+
 
